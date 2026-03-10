@@ -1,0 +1,39 @@
+/* Reset default browser margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: #74c2d2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: rgba(121, 229, 245, 0.929);
+}
+
+canvas {
+    background-color: #1c2b3d;
+    border: 4px solid #eec75b;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgb(249, 144, 161);
+}
+
+.instructions {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #ddddee;
+}
